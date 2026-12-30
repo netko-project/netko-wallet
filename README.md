@@ -43,7 +43,7 @@ The current release line is v1.0.0.4. It includes fixes for an encryption and de
 - **Earn protocol rewards.** The <a href="https://github.com/netko-project/netko-wallet-guides/blob/HEAD/netko-wallet-staking.md">Netko Wallet staking guide</a> explains the staking-only unlock, coin maturity and the 0.25 NETKO block subsidy that applies after block 900,000.
 - **Move to a new computer.** The <a href="https://github.com/netko-project/netko-wallet-guides/blob/HEAD/netko-wallet-restore.md">Netko Wallet restore guide</a> puts an old wallet.dat back in service on the current release.
 
-## Common Problems and Quick Fixes
+## Common Problems and Quick Fixes.
 
 | Symptom | First fix |
 | --- | --- |
